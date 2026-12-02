@@ -1,11 +1,14 @@
 #include <iostream>
 
 using namespace std;
-struct person {
+
+class person {
+public:
     string name;
     int sem;
     string courses;
 };
+
 int main() {
     //initialize
     person s1, s2;
@@ -33,6 +36,6 @@ int main() {
     s1.courses = "Web ";
     s1.sem++;
     cout << s1.name << " " << s1.sem << " " << s1.courses << endl;
-    
+
     return 0;
 }
